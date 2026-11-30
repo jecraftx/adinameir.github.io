@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=5fa83a&height=180&section=header&text=Adina%20Meiremkhankyzy&fontSize=34&fontColor=ffffff&fontAlignY=40)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=5FA83A&center=true&vCenter=true&width=640&lines=CS+grad+from+Korea+University;Aspiring+software+engineer;Learning+ML;Full-stack+in+progress;Stock+market+watcher)](https://jecraftx.github.io/adinameir.github.io/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=5FA83A&center=true&vCenter=true&width=640&lines=Software+Engineer;Technical+Project+Manager;ML+tinkerer)](https://jecraftx.github.io/adinameir.github.io/)
 
 Seoul, Korea | ameiremkhankyzy@gmail.com
 
